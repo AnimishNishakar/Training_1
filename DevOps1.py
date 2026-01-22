@@ -4,7 +4,7 @@
 fruits = ["apple", "banana", "cherry"]
 
 for fruit in fruits:
-    print(fruit)
+    print("Name of fruits are :", fruit)
 
 
 #--------------------------------------------------------------
