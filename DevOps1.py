@@ -1,51 +1,20 @@
-#LIST examples
-#--------------------------------------------------------------
+#-------------------------------------------------------
+def print_indian_flag():
+    saffron = "🟧" * 15
+    white = "⬜" * 7 + "🔵" + "⬜" * 7
+    green = "🟩" * 15
 
-fruits = ["apple", "banana", "cherry"]
-
-for fruit in fruits:
-    print("Name of fruits are :", fruit)
-
-
-#--------------------------------------------------------------
-
+    print("\n" + saffron)
+    print(white)
+    print(green)
 
 
-numbers = [1, 2, 3, 4, 5]
+def republic_day_message():
+    print("\n🇮🇳 HAPPY REPUBLIC DAY 🇮🇳")
+    print("Unity • Integrity • Sovereignty")
+    print("Jai Hind 🇮🇳")
 
-for num in numbers:
-    print(num, "square is", num * num)
 
-
-#--------------------------------------------------------------
-
-number = [10, 20, 30, 40]
-total = 0
-
-for nums in number:
-    total += nums
-
-print("Total:", total)
-
-#--------------------------------------------------------------
-#--------------------------------------------------------------
-
-#TUPLE examples
-#--------------------------------------------------------------
-
-colors = ("red", "green", "blue")
-
-for color in colors:
-    print(color)
-
-#--------------------------------------------------------------
-
-numberss = (1, 2, 3, 4, 5, 6)
-
-for numm in numberss:
-    if num % 2 == 0:
-        print(numm, "is even")
-    else:
-        print(numm, "is odd")
-
-#--------------------------------------------------------------
+if __name__ == "__main__":
+    print_indian_flag()
+    republic_day_message()
